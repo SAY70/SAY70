@@ -58,7 +58,7 @@ I'm a remote sensing scientist with a **Ph.D. in Physics (microwave remote sensi
 | Project | What it does |
 |---|---|
 | 🌲 [**SCoBi-Subcanopy**](https://github.com/SAY70/scobi_og/tree/master/SCoBi_SubCanopy) 🔒 | Sub-canopy variant of the SCoBi first-order scattering model for investigating GNSS forest transmissivity |
-| 🛰️ [**satellite-data-search**](https://github.com/SAY70/satellite-data-search) | Satellite Data Search & Overpass Forecast Toolkit: pick an AOI, search and download Sentinel scenes, forecast future overpasses and track orbits live |
+| 🛰️ [**satellite-data-search**](https://github.com/SAY70/satellite-data-search) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22837461.svg)](https://doi.org/10.5281/zenodo.22837461) | Satellite Data Search & Overpass Forecast Toolkit: pick an AOI, search and download Sentinel scenes, forecast future overpasses and track orbits live |
 | 🥔 [**CAR-CNN-BiRNN**](https://github.com/SAY70/CAR-CNN-BiRNN) | Context-aware Conv1D-BiGRU-BiLSTM network for yield prediction from time-series UAS multispectral data |
 | 💼 [**jobscout**](https://github.com/SAY70/jobscout) | Finds visa-sponsoring faculty and research-scientist jobs: a free job-board search with a Streamlit app, no AI required |
 
@@ -67,8 +67,8 @@ I'm a remote sensing scientist with a **Ph.D. in Physics (microwave remote sensi
 ### 📄 Recent publications
 
 - **Yadav, S. A.** et al. (2025). *Deep transfer learning for UAV-based cross-crop yield prediction in root crops.* **Remote Sensing**, 17, 4054. [[paper]](https://www.mdpi.com/2072-4292/17/24/4054)
-- **Yadav, S. A.** et al. (2025). *Context-aware deep learning model for yield prediction in potato using time-series UAS multispectral data.* **IEEE JSTARS**, 18, 6096–6115.
-- **Yadav, S. A.** et al. (2026). *Calibrated PATH-based modeling and overlapping cylindrical voxelization for maize LAI mapping using UAS-LiDAR.* **IEEE JSTARS**.
+- **Yadav, S. A.** et al. (2025). *Context-aware deep learning model for yield prediction in potato using time-series UAS multispectral data.* **IEEE JSTARS**, 18, 6096–6115. [[paper]](https://ieeexplore.ieee.org/document/10873293)
+- **Yadav, S. A.** et al. (2026). *Calibrated PATH-based modeling and overlapping cylindrical voxelization for maize LAI mapping using UAS-LiDAR.* **IEEE JSTARS**. [[paper]](https://ieeexplore.ieee.org/document/11499410)
 
 ➡️ Full list on [Google Scholar](https://scholar.google.com/citations?user=I6wblyMAAAAJ&hl=en) and [my website](https://say70.github.io).
 
